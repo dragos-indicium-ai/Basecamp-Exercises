@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -204,6 +205,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '提出済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
@@ -378,5 +380,33 @@ export default {
     'Premier Industries': 'プレミア工業',
     'Stellar Components Ltd': 'ステラコンポーネンツ',
     'Dynamic Systems Ltd': 'ダイナミックシステムズ'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '需要予測に基づく予算ベースの補充推奨',
+    budget: '予算',
+    budgetRemaining: '残予算',
+    totalCost: '合計コスト',
+    itemsRecommended: '推奨品目数',
+    placeOrder: '注文する',
+    orderPlaced: '注文が正常に完了しました',
+    orderNumber: '注文番号',
+    leadTime: 'リードタイム',
+    days: '日',
+    noRecommendations: '現在の予算内に収まる品目がありません',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      quantity: '数量',
+      unitCost: '単価',
+      totalCost: '合計コスト',
+      trend: 'トレンド'
+    },
+    submittedOrders: '提出済み補充注文',
+    submittedDate: '提出日',
+    expectedDelivery: '予定配達日',
+    noSubmittedOrders: '補充注文はまだ提出されていません'
   }
 }
