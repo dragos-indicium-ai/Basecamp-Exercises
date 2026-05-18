@@ -21,12 +21,12 @@ git clone https://github.com/victorsteeb/Basecamp-Exercises.git
 ## What's inside
 
 ### Day 1
-| Folder | Session | Type |
-|--------|---------|------|
-| `day1/01_inventory-management` | Inventory Management (Claude Code workshop app) | Build-Along |
-| `day1/02_developer-platform` | Developer Platform | Build-Along |
-| `day1/03_prompt-rescue` | Prompt Rescue | Build-Along |
-| `day1/04_diagnosing-ai-problems` | Diagnosing AI Problems | Session materials |
+| Folder                           | Session                                         | Type              |
+|----------------------------------|-------------------------------------------------|-------------------|
+| `day1/01_inventory-management`   | Inventory Management (Claude Code workshop app) | Build-Along       |
+| `day1/02_developer-platform`     | Developer Platform                              | Build-Along       |
+| `day1/03_prompt-rescue`          | Prompt Rescue                                   | Build-Along       |
+| `day1/04_diagnosing-ai-problems` | Diagnosing AI Problems                          | Session materials |
 
 ### Day 2
 | Folder | Session | Type |
